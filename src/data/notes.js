@@ -7,6 +7,7 @@ export const IMAGES = {
   eden: { src: '/eden-preview.png', alt: 'EDEN robotics research', side: 'right' },
   fern: { src: '/projects/fern.png', alt: 'TalkR communication tools', side: 'left' },
   recreach: { src: '/recreach-preview.png', alt: 'RecReach basketball app', side: 'right' },
+  blindpassenger: { src: '/projects/blind-passenger.png', alt: 'Blind Passenger, a yellow page with an egg-shaped window onto a ship at night', side: 'right' },
   opensource: { src: '/projects/merchant-agent.png', alt: 'Merchant Agent', side: 'left' },
   honors: { src: '/vedant-at-yc.png', alt: 'Vedant at Y Combinator', side: 'left', portrait: true },
 }
@@ -26,6 +27,7 @@ const projects = {
     { id: 'pillar', title: 'Pillar', date: 'Summer between freshman and sophomore year', body: 'Built bespoke AI agents for real estate firms and realtors.' },
     { id: 'consulting', title: 'AI Consulting', date: 'June–September 2026', body: 'Built an AI consulting business from scratch. Generated $80,000 in revenue in three months and $15,000 in monthly recurring revenue from retainers.' },
     { id: 'recreach', title: 'RecReach', image: 'recreach', body: 'A platform for finding pickup basketball games. Built the iOS app and grew its social content to more than 3 million views in one summer.' },
+    { id: 'blind-passenger', title: 'Blind Passenger', date: 'December 2026', image: 'blindpassenger', body: 'A website that finds the blind spot in your eye and seats an AI inside it. The AI sees what you can\'t, and has to ask you to move.', links: [{ label: 'Play', href: 'https://blind-passenger.vercel.app' }, { label: 'Source', href: 'https://github.com/VedSoni-dev/blind-passenger' }] },
     { id: 'robotics', title: 'Open-source Robotics', image: 'eden', body: 'Worked on open-source robotics projects, including ROS-MCP-Server (about 1,500 GitHub stars) and TalkrBot, an AI-powered assistive robot built on ROS 2.', links: [{ label: 'ROS-MCP-Server', href: 'https://github.com/robotmcp/ros-mcp-server' }, { label: 'TalkrBot', href: 'https://github.com/VedSoni-dev/TalkrBot' }] },
     { id: 'opensource', title: 'Open Source', image: 'opensource', body: 'Tools for agents, learning, and getting things done.', links: [{ label: 'Merchant Agent', href: 'https://github.com/VedSoni-dev/merchant-agent' }, { label: 'Teachy', href: 'https://github.com/VedSoni-dev/teachy-web' }, { label: 'OmniWork', href: 'https://github.com/VedSoni-dev/omniwork' }, { label: 'GitHub', href: 'https://github.com/VedSoni-dev' }] },
   ],

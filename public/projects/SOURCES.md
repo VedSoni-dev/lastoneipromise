@@ -28,3 +28,7 @@ Also reviewed Vedant's LinkedIn profile and public activity at https://www.linke
 ## Notes phone redesign (November 2, 2026)
 
 - neocast.png: screenshot of the public https://neocast.live/ homepage, captured at 1200 by 800 for the Neocast hover preview. Other previews reuse the portfolio's existing photographs and project images.
+
+## Blind Passenger (December 31, 2026)
+
+- `blind-passenger.png`: screenshot of the opening page of https://blind-passenger.vercel.app.
